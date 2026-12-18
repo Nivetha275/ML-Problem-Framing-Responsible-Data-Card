@@ -1,0 +1,8 @@
+Risk,Impact,Mitigation,Severity
+Small dataset,Unreliable predictions,Collect more verified data,High
+Privacy risk,Customer privacy concerns,Remove unnecessary identifiers,High
+Data leakage,Misleading model performance,Use only information available before prediction,High
+False positives,Wasted retention resources,Use human review before retention actions,Medium
+False negatives,Potential customer loss,Monitor recall and missed churn cases,High
+Biased predictions,Unfair treatment,Evaluate performance across customer groups,High
+Incorrect predictions,Wrong business decisions,Introduce abstention and manual review,High
